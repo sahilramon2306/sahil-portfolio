@@ -1,0 +1,2193 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium portfolio for Sahil Reza, a full-stack software professional specializing in Java, Spring Boot, REST APIs, SQL, React, Node.js, and MongoDB."
+    />
+    <meta name="author" content="Sahil Reza" />
+    <meta
+      name="keywords"
+      content="Sahil Reza, Java Developer, Spring Boot Developer, MERN Developer, Full Stack Developer, Technical Support Engineer, REST API, SQL, React, Node.js"
+    />
+    <meta name="theme-color" content="#0c7a63" />
+    <meta property="og:title" content="Sahil Reza | Full-Stack Software Portfolio" />
+    <meta
+      property="og:description"
+      content="Java, Spring Boot, REST APIs, SQL, React, Node.js, Express, and MongoDB portfolio for Sahil Reza."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://github.com/sahilramon2306.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c7a63'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='25' font-weight='800' fill='white'%3ESR%3C/text%3E%3C/svg%3E"
+    />
+    <title>Sahil Reza | Full-Stack Software Portfolio</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f8f4;
+        --bg-strong: #ebeeda;
+        --text: #121511;
+        --muted: #5f685e;
+        --surface: #ffffff;
+        --surface-strong: #eff4ec;
+        --line: rgba(18, 21, 17, 0.12);
+        --line-strong: rgba(18, 21, 17, 0.22);
+        --accent: #0c7a63;
+        --accent-strong: #075743;
+        --blue: #265fd7;
+        --gold: #b7791f;
+        --coral: #bd3f32;
+        --shadow: 0 24px 70px rgba(18, 21, 17, 0.12);
+        --shadow-tight: 0 12px 32px rgba(18, 21, 17, 0.1);
+        --max: 1180px;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+      }
+
+      [data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #10130f;
+        --bg-strong: #171d14;
+        --text: #f4f7ef;
+        --muted: #aeb8a8;
+        --surface: #171a15;
+        --surface-strong: #1e251a;
+        --line: rgba(244, 247, 239, 0.13);
+        --line-strong: rgba(244, 247, 239, 0.24);
+        --accent: #55c8a8;
+        --accent-strong: #84e3c7;
+        --blue: #7ea2ff;
+        --gold: #e2b764;
+        --coral: #ef7b6e;
+        --shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+        --shadow-tight: 0 12px 32px rgba(0, 0, 0, 0.28);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        background:
+          linear-gradient(90deg, rgba(12, 122, 99, 0.04) 1px, transparent 1px),
+          linear-gradient(rgba(12, 122, 99, 0.035) 1px, transparent 1px),
+          var(--bg);
+        background-size: 46px 46px;
+        line-height: 1.6;
+      }
+
+      body.nav-open {
+        overflow: hidden;
+      }
+
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+
+      button {
+        cursor: pointer;
+      }
+
+      ::selection {
+        color: #ffffff;
+        background: var(--accent);
+      }
+
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent);
+        outline-offset: 3px;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .skip-link {
+        position: fixed;
+        top: 0.75rem;
+        left: 0.75rem;
+        z-index: 999;
+        padding: 0.65rem 0.8rem;
+        border-radius: 8px;
+        color: #ffffff;
+        background: var(--accent-strong);
+        transform: translateY(-160%);
+        transition: transform 180ms ease;
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      .progress {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 80;
+        height: 3px;
+        background: transparent;
+      }
+
+      .progress span {
+        display: block;
+        width: 0;
+        height: 100%;
+        background: linear-gradient(90deg, var(--accent), var(--blue), var(--gold));
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 70;
+        border-bottom: 1px solid var(--line);
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(18px);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: min(100% - 2rem, var(--max));
+        min-height: 4.5rem;
+        margin: 0 auto;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.72rem;
+        font-weight: 800;
+        letter-spacing: 0;
+      }
+
+      .brand-mark {
+        display: grid;
+        place-items: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 8px;
+        color: #ffffff;
+        background:
+          linear-gradient(135deg, rgba(12, 122, 99, 0.96), rgba(38, 95, 215, 0.84)),
+          #0c7a63;
+        box-shadow: var(--shadow-tight);
+      }
+
+      .brand small {
+        display: block;
+        margin-top: -0.18rem;
+        color: var(--muted);
+        font-size: 0.74rem;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 0.2rem;
+      }
+
+      .nav-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.35rem;
+        padding: 0 0.82rem;
+        border-radius: 8px;
+        color: var(--muted);
+        font-size: 0.92rem;
+        font-weight: 700;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--text);
+        background: var(--surface-strong);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .icon-btn,
+      .menu-btn {
+        display: grid;
+        place-items: center;
+        width: 2.45rem;
+        height: 2.45rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--text);
+        background: var(--surface);
+        box-shadow: 0 7px 18px rgba(18, 21, 17, 0.06);
+      }
+
+      .icon-btn:hover,
+      .menu-btn:hover {
+        border-color: var(--line-strong);
+      }
+
+      .theme-icon,
+      .menu-icon {
+        position: relative;
+        display: block;
+      }
+
+      .theme-icon {
+        width: 1.08rem;
+        height: 1.08rem;
+        border: 2px solid currentColor;
+        border-radius: 50%;
+      }
+
+      [data-theme="dark"] .theme-icon {
+        background: currentColor;
+        box-shadow: inset -0.38rem 0 0 var(--surface);
+      }
+
+      .menu-icon,
+      .menu-icon::before,
+      .menu-icon::after {
+        width: 1.16rem;
+        height: 2px;
+        border-radius: 999px;
+        background: currentColor;
+        transition:
+          transform 180ms ease,
+          opacity 180ms ease;
+      }
+
+      .menu-icon::before,
+      .menu-icon::after {
+        position: absolute;
+        left: 0;
+        content: "";
+      }
+
+      .menu-icon::before {
+        top: -0.38rem;
+      }
+
+      .menu-icon::after {
+        top: 0.38rem;
+      }
+
+      body.nav-open .menu-icon {
+        background: transparent;
+      }
+
+      body.nav-open .menu-icon::before {
+        transform: translateY(0.38rem) rotate(45deg);
+      }
+
+      body.nav-open .menu-icon::after {
+        transform: translateY(-0.38rem) rotate(-45deg);
+      }
+
+      .menu-btn {
+        display: none;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        min-height: 2.9rem;
+        padding: 0 1.05rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 8px;
+        color: var(--text);
+        background: var(--surface);
+        font-weight: 800;
+        box-shadow: 0 10px 24px rgba(18, 21, 17, 0.08);
+        transition:
+          transform 180ms ease,
+          border-color 180ms ease,
+          background 180ms ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        border-color: color-mix(in srgb, var(--accent) 52%, var(--line-strong));
+      }
+
+      .btn.primary {
+        color: #ffffff;
+        border-color: var(--accent);
+        background: linear-gradient(135deg, var(--accent), var(--blue));
+      }
+
+      .hero {
+        position: relative;
+        min-height: 86svh;
+        overflow: hidden;
+        border-bottom: 1px solid var(--line);
+        background: var(--bg);
+      }
+
+      .hero::before {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(90deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 72%, transparent) 42%, transparent 100%),
+          linear-gradient(0deg, var(--bg) 0%, transparent 34%),
+          url("https://github.com/sahilramon2306.png");
+        background-position: center, center, right 10% center;
+        background-repeat: no-repeat;
+        background-size: auto, auto, min(46rem, 58vw);
+        content: "";
+        opacity: 0.22;
+      }
+
+      .hero::after {
+        position: absolute;
+        inset: auto 0 0;
+        height: 32%;
+        background:
+          repeating-linear-gradient(
+            90deg,
+            transparent 0 3.2rem,
+            color-mix(in srgb, var(--line) 70%, transparent) 3.2rem 3.25rem
+          );
+        content: "";
+        pointer-events: none;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(20rem, 0.48fr);
+        gap: clamp(1.5rem, 5vw, 4.6rem);
+        align-content: end;
+        align-items: end;
+        width: min(100% - 2rem, var(--max));
+        min-height: 86svh;
+        margin: 0 auto;
+        padding: 5rem 0 3rem;
+      }
+
+      .hero-copy {
+        max-width: 760px;
+      }
+
+      .hero-bento {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .availability-card,
+      .terminal-card {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: color-mix(in srgb, var(--surface) 90%, transparent);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(18px);
+      }
+
+      .availability-card {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 1rem;
+        align-items: center;
+        padding: 1rem;
+      }
+
+      .avatar-frame {
+        position: relative;
+        width: 5.4rem;
+        aspect-ratio: 1;
+        overflow: hidden;
+        border: 1px solid var(--line-strong);
+        border-radius: 8px;
+        background: var(--surface-strong);
+      }
+
+      .avatar-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .status-dot {
+        position: absolute;
+        right: 0.45rem;
+        bottom: 0.45rem;
+        width: 0.85rem;
+        height: 0.85rem;
+        border: 2px solid var(--surface);
+        border-radius: 50%;
+        background: #22c55e;
+      }
+
+      .availability-card span,
+      .terminal-card span {
+        color: var(--muted);
+        font-size: 0.78rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .availability-card strong {
+        display: block;
+        margin-top: 0.2rem;
+        font-size: 1.15rem;
+        line-height: 1.15;
+      }
+
+      .availability-card p {
+        margin: 0.45rem 0 0;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .terminal-card {
+        padding: 1rem;
+      }
+
+      .terminal-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.72rem 0;
+        border-bottom: 1px solid var(--line);
+        color: color-mix(in srgb, var(--text) 82%, var(--muted));
+        font-family: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+        font-size: 0.86rem;
+      }
+
+      .terminal-row:last-child {
+        border-bottom: 0;
+      }
+
+      .terminal-row code {
+        color: var(--accent-strong);
+        font: inherit;
+        font-weight: 800;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        margin: 0 0 1.1rem;
+        color: var(--accent-strong);
+        font-size: 0.82rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 2rem;
+        height: 2px;
+        background: var(--accent);
+        content: "";
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 10ch;
+        margin-bottom: 1.05rem;
+        font-size: clamp(4.2rem, 10vw, 9.2rem);
+        line-height: 0.88;
+        letter-spacing: 0;
+      }
+
+      .hero-lead {
+        max-width: 680px;
+        margin-bottom: 1.7rem;
+        color: color-mix(in srgb, var(--text) 78%, var(--muted));
+        font-size: clamp(1.05rem, 1.7vw, 1.32rem);
+      }
+
+      .hero-actions,
+      .section-actions,
+      .project-links,
+      .contact-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.72rem;
+      }
+
+      .hero-metrics {
+        display: grid;
+        grid-column: 1 / -1;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1px;
+        width: min(100%, 920px);
+        margin-top: 3.2rem;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--line);
+        box-shadow: var(--shadow);
+      }
+
+      .metric {
+        min-height: 7.2rem;
+        padding: 1rem;
+        background: color-mix(in srgb, var(--surface) 90%, transparent);
+        backdrop-filter: blur(18px);
+      }
+
+      .metric strong {
+        display: block;
+        color: var(--text);
+        font-size: clamp(1.65rem, 3vw, 2.45rem);
+        line-height: 1;
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 0.52rem;
+        color: var(--muted);
+        font-size: 0.86rem;
+        font-weight: 750;
+      }
+
+      .signal-band {
+        border-bottom: 1px solid var(--line);
+        background: var(--surface);
+      }
+
+      .signal-inner {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        width: min(100%, var(--max));
+        margin: 0 auto;
+      }
+
+      .signal {
+        min-height: 7rem;
+        padding: 1.2rem 1rem;
+        border-left: 1px solid var(--line);
+      }
+
+      .signal:last-child {
+        border-right: 1px solid var(--line);
+      }
+
+      .signal span {
+        display: block;
+        color: var(--muted);
+        font-size: 0.75rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .signal strong {
+        display: block;
+        margin-top: 0.4rem;
+        font-size: 1rem;
+        line-height: 1.25;
+      }
+
+      .section {
+        padding: clamp(4rem, 8vw, 7rem) 0;
+      }
+
+      .section.alt {
+        background: color-mix(in srgb, var(--bg-strong) 66%, var(--bg));
+        border-block: 1px solid var(--line);
+      }
+
+      .container {
+        width: min(100% - 2rem, var(--max));
+        margin: 0 auto;
+      }
+
+      .section-head {
+        display: grid;
+        grid-template-columns: minmax(0, 0.8fr) minmax(16rem, 0.7fr);
+        gap: clamp(1.5rem, 5vw, 5rem);
+        align-items: end;
+        margin-bottom: 2.2rem;
+      }
+
+      .section-kicker {
+        margin-bottom: 0.65rem;
+        color: var(--accent-strong);
+        font-size: 0.78rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      h2 {
+        margin-bottom: 0;
+        font-size: clamp(2.25rem, 5vw, 4.8rem);
+        line-height: 0.98;
+        letter-spacing: 0;
+      }
+
+      .section-head p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 1rem;
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 1px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--line);
+        box-shadow: var(--shadow);
+      }
+
+      .profile-panel,
+      .story-panel {
+        background: var(--surface);
+      }
+
+      .profile-panel {
+        display: grid;
+        align-content: end;
+        min-height: 34rem;
+        padding: clamp(1.2rem, 3vw, 2rem);
+        background:
+          linear-gradient(180deg, transparent, color-mix(in srgb, var(--surface) 80%, transparent)),
+          url("https://github.com/sahilramon2306.png") center 16% / min(20rem, 80%) no-repeat,
+          var(--surface);
+      }
+
+      .profile-panel h3 {
+        margin-bottom: 0.35rem;
+        font-size: 2rem;
+        line-height: 1;
+      }
+
+      .profile-panel p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .story-panel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .story-block {
+        min-height: 15rem;
+        padding: clamp(1.2rem, 3vw, 1.65rem);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .story-block:nth-child(odd) {
+        border-right: 1px solid var(--line);
+      }
+
+      .story-block:nth-last-child(-n + 2) {
+        border-bottom: 0;
+      }
+
+      .story-block .number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.15rem;
+        height: 2.15rem;
+        margin-bottom: 1.1rem;
+        border-radius: 8px;
+        color: #ffffff;
+        background: var(--accent);
+        font-size: 0.82rem;
+        font-weight: 900;
+      }
+
+      .story-block:nth-child(2) .number {
+        background: var(--blue);
+      }
+
+      .story-block:nth-child(3) .number {
+        background: var(--gold);
+      }
+
+      .story-block:nth-child(4) .number {
+        background: var(--coral);
+      }
+
+      .story-block h3 {
+        margin-bottom: 0.55rem;
+        font-size: 1.15rem;
+        line-height: 1.2;
+      }
+
+      .story-block p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .timeline {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .experience-item {
+        display: grid;
+        grid-template-columns: minmax(13rem, 0.35fr) minmax(0, 1fr);
+        gap: 1px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--line);
+        box-shadow: var(--shadow-tight);
+      }
+
+      .experience-meta,
+      .experience-body {
+        padding: clamp(1.1rem, 3vw, 1.7rem);
+        background: var(--surface);
+      }
+
+      .experience-meta span {
+        display: block;
+        color: var(--accent-strong);
+        font-size: 0.78rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .experience-meta strong {
+        display: block;
+        margin-top: 0.5rem;
+        font-size: 1.25rem;
+        line-height: 1.18;
+      }
+
+      .experience-body h3 {
+        margin-bottom: 0.35rem;
+        font-size: 1.45rem;
+        line-height: 1.15;
+      }
+
+      .stack-line {
+        margin-bottom: 1rem;
+        color: var(--muted);
+        font-weight: 750;
+      }
+
+      .check-list {
+        display: grid;
+        gap: 0.72rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .check-list li {
+        position: relative;
+        padding-left: 1.35rem;
+        color: color-mix(in srgb, var(--text) 78%, var(--muted));
+      }
+
+      .check-list li::before {
+        position: absolute;
+        top: 0.66rem;
+        left: 0;
+        width: 0.48rem;
+        height: 0.48rem;
+        border-radius: 50%;
+        background: var(--accent);
+        content: "";
+      }
+
+      .method-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--line);
+        box-shadow: var(--shadow);
+      }
+
+      .method-card {
+        min-height: 18rem;
+        padding: clamp(1.1rem, 3vw, 1.55rem);
+        background: var(--surface);
+      }
+
+      .method-card span {
+        display: inline-grid;
+        place-items: center;
+        width: 2.35rem;
+        height: 2.35rem;
+        margin-bottom: 1.6rem;
+        border-radius: 8px;
+        color: #ffffff;
+        background: var(--accent);
+        font-weight: 900;
+      }
+
+      .method-card:nth-child(2) span {
+        background: var(--blue);
+      }
+
+      .method-card:nth-child(3) span {
+        background: var(--gold);
+      }
+
+      .method-card:nth-child(4) span {
+        background: var(--coral);
+      }
+
+      .method-card h3 {
+        margin-bottom: 0.55rem;
+        font-size: 1.1rem;
+        line-height: 1.15;
+      }
+
+      .method-card p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .project-tools {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 1.2rem;
+      }
+
+      .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+      }
+
+      .filter-btn {
+        min-height: 2.45rem;
+        padding: 0 0.92rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--muted);
+        background: var(--surface);
+        font-weight: 800;
+      }
+
+      .filter-btn.active,
+      .filter-btn:hover {
+        color: #ffffff;
+        border-color: var(--accent);
+        background: var(--accent);
+      }
+
+      .project-search {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        min-width: min(100%, 19rem);
+        min-height: 2.7rem;
+        padding: 0 0.85rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--muted);
+        background: var(--surface);
+        box-shadow: 0 8px 20px rgba(18, 21, 17, 0.06);
+      }
+
+      .project-search input {
+        width: 100%;
+        min-width: 0;
+        border: 0;
+        outline: 0;
+        color: var(--text);
+        background: transparent;
+      }
+
+      .search-glyph {
+        position: relative;
+        width: 0.9rem;
+        height: 0.9rem;
+        border: 2px solid currentColor;
+        border-radius: 50%;
+        flex: 0 0 auto;
+      }
+
+      .search-glyph::after {
+        position: absolute;
+        right: -0.35rem;
+        bottom: -0.28rem;
+        width: 0.42rem;
+        height: 2px;
+        border-radius: 999px;
+        background: currentColor;
+        content: "";
+        transform: rotate(45deg);
+      }
+
+      .project-count {
+        margin: -0.35rem 0 1.2rem;
+        color: var(--muted);
+        font-size: 0.88rem;
+        font-weight: 800;
+      }
+
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .project-card {
+        display: grid;
+        min-height: 25rem;
+        padding: 1.1rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        box-shadow: var(--shadow-tight);
+      }
+
+      .project-card[hidden] {
+        display: none;
+      }
+
+      .project-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 3rem;
+      }
+
+      .project-index {
+        display: grid;
+        place-items: center;
+        width: 2.45rem;
+        height: 2.45rem;
+        border-radius: 8px;
+        color: #ffffff;
+        background: var(--text);
+        font-weight: 900;
+      }
+
+      .project-type {
+        color: var(--muted);
+        font-size: 0.76rem;
+        font-weight: 900;
+        text-align: right;
+        text-transform: uppercase;
+      }
+
+      .project-card h3 {
+        margin-bottom: 0.6rem;
+        font-size: 1.35rem;
+        line-height: 1.12;
+      }
+
+      .project-card p {
+        margin-bottom: 1.25rem;
+        color: var(--muted);
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin: auto 0 1.1rem;
+        padding: 0;
+        list-style: none;
+      }
+
+      .tag-list li {
+        padding: 0.35rem 0.48rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--muted);
+        background: var(--surface-strong);
+        font-size: 0.77rem;
+        font-weight: 800;
+      }
+
+      .project-links a {
+        color: var(--accent-strong);
+        font-weight: 900;
+      }
+
+      .project-links a:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.18rem;
+      }
+
+      .skills-layout {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 1px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--line);
+        box-shadow: var(--shadow);
+      }
+
+      .skill-feature,
+      .skill-cloud {
+        background: var(--surface);
+      }
+
+      .skill-feature {
+        padding: clamp(1.25rem, 3vw, 2rem);
+      }
+
+      .skill-feature h3 {
+        margin-bottom: 0.65rem;
+        font-size: clamp(1.8rem, 4vw, 3.4rem);
+        line-height: 0.98;
+      }
+
+      .skill-feature p {
+        color: var(--muted);
+      }
+
+      .skill-columns {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1px;
+        background: var(--line);
+      }
+
+      .skill-group {
+        padding: 1.25rem;
+        background: var(--surface);
+      }
+
+      .skill-group h3 {
+        margin-bottom: 0.8rem;
+        color: var(--accent-strong);
+        font-size: 0.82rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .skill-group ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .skill-group li {
+        padding: 0.45rem 0.58rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface-strong);
+        font-size: 0.84rem;
+        font-weight: 800;
+      }
+
+      .education-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .education-card {
+        min-height: 16rem;
+        padding: clamp(1.2rem, 3vw, 1.65rem);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        box-shadow: var(--shadow-tight);
+      }
+
+      .education-card span {
+        color: var(--accent-strong);
+        font-size: 0.78rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .education-card h3 {
+        margin: 0.55rem 0;
+        font-size: 1.35rem;
+        line-height: 1.15;
+      }
+
+      .education-card p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .contact-section {
+        padding: clamp(4rem, 8vw, 7rem) 0 2rem;
+        color: #ffffff;
+        background:
+          linear-gradient(135deg, rgba(12, 122, 99, 0.96), rgba(18, 21, 17, 0.96)),
+          #121511;
+      }
+
+      .contact-wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(18rem, 0.55fr);
+        gap: clamp(1.5rem, 5vw, 4rem);
+        align-items: end;
+      }
+
+      .contact-section .section-kicker,
+      .contact-section h2 {
+        color: #ffffff;
+      }
+
+      .contact-section p {
+        color: rgba(255, 255, 255, 0.76);
+      }
+
+      .contact-panel {
+        padding: 1.2rem;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .contact-panel a,
+      .contact-panel button {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 3rem;
+        padding: 0.75rem 0;
+        border: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+        color: #ffffff;
+        background: transparent;
+        text-align: left;
+        font-weight: 800;
+      }
+
+      .contact-panel a:last-child,
+      .contact-panel button:last-child {
+        border-bottom: 0;
+      }
+
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        width: min(100% - 2rem, var(--max));
+        margin: 4rem auto 0;
+        padding-top: 1.2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 520ms ease,
+          transform 520ms ease;
+      }
+
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition: none !important;
+        }
+
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      @media (max-width: 980px) {
+        .hero-inner {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-bento {
+          max-width: 40rem;
+        }
+
+        .hero-metrics,
+        .signal-inner,
+        .method-grid,
+        .project-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .section-head,
+        .about-grid,
+        .skills-layout,
+        .contact-wrap {
+          grid-template-columns: 1fr;
+        }
+
+        .profile-panel {
+          min-height: 26rem;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .nav-links {
+          position: fixed;
+          inset: 4.5rem 0 auto;
+          display: none;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          padding: 0.7rem 1rem 1rem;
+          border-bottom: 1px solid var(--line);
+          background: var(--bg);
+        }
+
+        body.nav-open .nav-links {
+          display: flex;
+        }
+
+        .nav-links a {
+          min-height: 3rem;
+          border-bottom: 1px solid var(--line);
+          border-radius: 0;
+        }
+
+        .menu-btn {
+          display: grid;
+        }
+
+        .hero::before {
+          background:
+            linear-gradient(180deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 82%, transparent) 55%, var(--bg) 100%),
+            url("https://github.com/sahilramon2306.png");
+          background-position: center, center 14%;
+          background-repeat: no-repeat;
+          background-size: auto, min(23rem, 86vw);
+          opacity: 0.2;
+        }
+
+        .hero-inner {
+          align-content: end;
+          padding-top: 8rem;
+        }
+
+        h1 {
+          font-size: clamp(3.5rem, 18vw, 5.4rem);
+        }
+
+        .hero-metrics,
+        .signal-inner,
+        .story-panel,
+        .experience-item,
+        .method-grid,
+        .project-grid,
+        .skill-columns,
+        .education-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .project-tools {
+          align-items: stretch;
+          flex-direction: column;
+        }
+
+        .project-search {
+          width: 100%;
+        }
+
+        .story-block:nth-child(odd) {
+          border-right: 0;
+        }
+
+        .story-block:nth-last-child(2) {
+          border-bottom: 1px solid var(--line);
+        }
+
+        .signal,
+        .signal:last-child {
+          border-right: 0;
+          border-left: 0;
+          border-bottom: 1px solid var(--line);
+        }
+
+        .metric {
+          min-height: 6.3rem;
+        }
+
+        .footer {
+          flex-direction: column;
+        }
+      }
+
+      @media (max-width: 460px) {
+        .nav {
+          width: min(100% - 1rem, var(--max));
+        }
+
+        .container,
+        .hero-inner,
+        .footer {
+          width: min(100% - 1rem, var(--max));
+        }
+
+        .brand small {
+          display: none;
+        }
+
+        .btn {
+          width: 100%;
+        }
+
+        .hero-actions,
+        .section-actions,
+        .contact-actions {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Sahil Reza home">
+          <span class="brand-mark">SR</span>
+          <span>Sahil Reza <small>Software Portfolio</small></span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#method">Method</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme">
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+          <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu">
+            <span class="menu-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-label="Sahil Reza introduction">
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Kolkata, India - Full-stack software professional</p>
+            <h1>Sahil Reza</h1>
+            <p class="hero-lead">
+              I build and support production-ready software across Java, Spring Boot, REST APIs,
+              SQL, React, Node.js, Express, and MongoDB. My strength is turning messy application,
+              API, database, and server problems into stable user experiences.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="mailto:sahilreza0000@gmail.com">Hire Sahil</a>
+              <a class="btn" href="https://github.com/sahilramon2306" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="btn" href="https://www.linkedin.com/in/sahil-reza-8b097a1ba/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a class="btn" href="https://drive.google.com/file/d/1tbL9m4wNVuABo3fyuMRLGfj2od4D3R1q/view?usp=sharing" target="_blank" rel="noreferrer">Resume PDF</a>
+            </div>
+          </div>
+
+          <aside class="hero-bento reveal" aria-label="Current focus and workflow">
+            <div class="availability-card">
+              <div class="avatar-frame">
+                <img src="https://github.com/sahilramon2306.png" alt="Sahil Reza profile" />
+                <span class="status-dot" aria-hidden="true"></span>
+              </div>
+              <div>
+                <span>Available for roles</span>
+                <strong>Java, Spring Boot, MERN, REST API support</strong>
+                <p>Kolkata based, remote-ready, focused on stable product delivery.</p>
+              </div>
+            </div>
+
+            <div class="terminal-card" aria-label="Engineering workflow">
+              <span>Operating mode</span>
+              <div class="terminal-row">
+                <code>triage</code>
+                <strong>application - API - database</strong>
+              </div>
+              <div class="terminal-row">
+                <code>diagnose</code>
+                <strong>SQL - logs - reproduction</strong>
+              </div>
+              <div class="terminal-row">
+                <code>deliver</code>
+                <strong>fix - validate - document</strong>
+              </div>
+            </div>
+          </aside>
+
+          <div class="hero-metrics reveal" aria-label="Professional highlights">
+            <div class="metric">
+              <strong>2+</strong>
+              <span>Years of production and full-stack practice</span>
+            </div>
+            <div class="metric">
+              <strong>8.15</strong>
+              <span>B.Tech CGPA in engineering</span>
+            </div>
+            <div class="metric">
+              <strong>12+</strong>
+              <span>Core technologies across backend and frontend</span>
+            </div>
+            <div class="metric">
+              <strong>6</strong>
+              <span>Portfolio projects spanning MERN and APIs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="signal-band" aria-label="Core strengths">
+        <div class="signal-inner">
+          <div class="signal reveal">
+            <span>Backend</span>
+            <strong>Java, Spring Boot, REST APIs</strong>
+          </div>
+          <div class="signal reveal">
+            <span>Database</span>
+            <strong>MS SQL Server, MySQL, MongoDB</strong>
+          </div>
+          <div class="signal reveal">
+            <span>Frontend</span>
+            <strong>React, JavaScript, HTML, CSS</strong>
+          </div>
+          <div class="signal reveal">
+            <span>Delivery</span>
+            <strong>Testing, deployment validation, support</strong>
+          </div>
+          <div class="signal reveal">
+            <span>Mindset</span>
+            <strong>Root-cause analysis under pressure</strong>
+          </div>
+        </div>
+      </div>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Profile</p>
+              <h2>Engineer for the real world.</h2>
+            </div>
+            <p>
+              Sahil combines software development fundamentals with day-to-day production support
+              discipline: debugging, SQL analysis, regression testing, documentation, and calm
+              coordination with development teams.
+            </p>
+          </div>
+
+          <div class="about-grid reveal">
+            <div class="profile-panel">
+              <h3>Sahil Reza</h3>
+              <p>Technical Support Engineer at Euphoria Infotech (India) Limited.</p>
+            </div>
+
+            <div class="story-panel">
+              <article class="story-block">
+                <span class="number">01</span>
+                <h3>Production troubleshooting</h3>
+                <p>
+                  Investigates application, API, database, and server issues across testing and
+                  production environments.
+                </p>
+              </article>
+              <article class="story-block">
+                <span class="number">02</span>
+                <h3>Full-stack builds</h3>
+                <p>
+                  Ships MERN and React applications with authentication, CRUD flows, carts,
+                  orders, public APIs, and responsive UI design.
+                </p>
+              </article>
+              <article class="story-block">
+                <span class="number">03</span>
+                <h3>SQL and API fluency</h3>
+                <p>
+                  Uses SQL query analysis, REST integration, XML, and JSON to isolate causes and
+                  improve reliability.
+                </p>
+              </article>
+              <article class="story-block">
+                <span class="number">04</span>
+                <h3>Ownership under pressure</h3>
+                <p>
+                  Supports incidents, verifies fixes, monitors systems, and keeps stakeholders
+                  moving toward resolution.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="experience">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Experience</p>
+              <h2>Current production impact.</h2>
+            </div>
+            <p>
+              A role focused on reliability, support engineering, issue analysis, and keeping
+              critical academic and administrative systems stable.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="experience-item reveal">
+              <div class="experience-meta">
+                <span>March 2024 - Present</span>
+                <strong>Euphoria Infotech (India) Limited</strong>
+              </div>
+              <div class="experience-body">
+                <h3>Technical Support Engineer</h3>
+                <p class="stack-line">
+                  Java, Spring Boot, REST APIs, XML, JSON, MS SQL Server, SVN
+                </p>
+                <ul class="check-list">
+                  <li>
+                    Troubleshoot application, API, database, and server-related issues in
+                    production and testing environments.
+                  </li>
+                  <li>
+                    Analyze customer-reported issues, identify root causes, and coordinate with
+                    development teams for timely resolution.
+                  </li>
+                  <li>
+                    Perform SQL query analysis and advanced MS SQL Server troubleshooting to
+                    improve system performance and reliability.
+                  </li>
+                  <li>
+                    Support incident management, maintain technical documentation, and monitor
+                    system performance.
+                  </li>
+                  <li>
+                    Assist in deployment validation, regression testing, and bug verification
+                    across environments.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="experience-item reveal">
+              <div class="experience-meta">
+                <span>Product module work</span>
+                <strong>University Management System</strong>
+              </div>
+              <div class="experience-body">
+                <h3>Developer and Technical Support Engineer</h3>
+                <p class="stack-line">Student forms, semester fees, results, profile management</p>
+                <ul class="check-list">
+                  <li>
+                    Contributed to development, maintenance, and support for critical academic
+                    workflows.
+                  </li>
+                  <li>
+                    Delivered troubleshooting, user support, bug fixing, and monitoring for smooth
+                    administrative operations.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="method">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Work Method</p>
+              <h2>How Sahil handles production pressure.</h2>
+            </div>
+            <p>
+              The portfolio is not only about stacks. It also shows a practical delivery loop:
+              clarify the issue, reproduce the behavior, isolate the cause, validate the fix, and
+              keep the system understandable for the next incident.
+            </p>
+          </div>
+
+          <div class="method-grid">
+            <article class="method-card reveal">
+              <span>01</span>
+              <h3>Clarify the signal</h3>
+              <p>
+                Turn customer reports into a clean problem statement with environment, module,
+                impact, expected behavior, and observed behavior.
+              </p>
+            </article>
+            <article class="method-card reveal">
+              <span>02</span>
+              <h3>Reproduce and isolate</h3>
+              <p>
+                Use API checks, SQL analysis, logs, and controlled test flows to narrow failures
+                without guessing.
+              </p>
+            </article>
+            <article class="method-card reveal">
+              <span>03</span>
+              <h3>Coordinate the fix</h3>
+              <p>
+                Work with development teams, share crisp findings, and keep resolution moving
+                across support and engineering.
+              </p>
+            </article>
+            <article class="method-card reveal">
+              <span>04</span>
+              <h3>Validate and document</h3>
+              <p>
+                Confirm the fix through regression testing, deployment validation, bug
+                verification, and durable technical notes.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Selected Projects</p>
+              <h2>Proof through shipped systems.</h2>
+            </div>
+            <p>
+              A focused set of projects showing backend APIs, full-stack MERN architecture,
+              responsive React interfaces, authentication, and practical integrations.
+            </p>
+          </div>
+
+          <div class="project-tools reveal">
+            <div class="filters" aria-label="Project filters">
+              <button class="filter-btn active" type="button" data-filter="all">All</button>
+              <button class="filter-btn" type="button" data-filter="fullstack">Full-stack</button>
+              <button class="filter-btn" type="button" data-filter="backend">Backend</button>
+              <button class="filter-btn" type="button" data-filter="react">React</button>
+            </div>
+
+            <label class="project-search">
+              <span class="search-glyph" aria-hidden="true"></span>
+              <span class="sr-only">Search projects</span>
+              <input id="projectSearch" type="search" placeholder="Project or stack" autocomplete="off" />
+            </label>
+          </div>
+          <p class="project-count" id="projectCount">Showing 6 selected projects</p>
+
+          <div class="project-grid">
+            <article class="project-card reveal" data-type="fullstack">
+              <div class="project-top">
+                <span class="project-index">01</span>
+                <span class="project-type">Full-stack e-commerce</span>
+              </div>
+              <h3>SahimonCart</h3>
+              <p>
+                A MERN e-commerce web app with authentication, product management, dynamic cart
+                behavior, order handling, responsive UI, and REST API integration.
+              </p>
+              <ul class="tag-list">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/sahilramon2306/Ecommerce" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-type="fullstack">
+              <div class="project-top">
+                <span class="project-index">02</span>
+                <span class="project-type">MERN CRUD system</span>
+              </div>
+              <h3>User Directory MERN</h3>
+              <p>
+                A full-stack user management application with comprehensive CRUD functionality and
+                a clean RESTful API connection between React and Node.js.
+              </p>
+              <ul class="tag-list">
+                <li>MERN</li>
+                <li>REST API</li>
+                <li>CRUD</li>
+                <li>Responsive UI</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/sahilramon2306/user-directory-mern" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-type="backend">
+              <div class="project-top">
+                <span class="project-index">03</span>
+                <span class="project-type">Social backend API</span>
+              </div>
+              <h3>Socialsync Backend</h3>
+              <p>
+                A modular social media backend with authentication, posts, likes, comments,
+                followers, direct messaging, and a scalable RESTful architecture.
+              </p>
+              <ul class="tag-list">
+                <li>Node.js</li>
+                <li>MongoDB</li>
+                <li>Auth</li>
+                <li>Messaging</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/sahilramon2306/socialsync-backend" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-type="backend">
+              <div class="project-top">
+                <span class="project-index">04</span>
+                <span class="project-type">Blog backend</span>
+              </div>
+              <h3>Blogverse by Sahil</h3>
+              <p>
+                A lightweight blog backend with RESTful APIs for posts, users, and comments,
+                designed for maintainable content workflows.
+              </p>
+              <ul class="tag-list">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+                <li>REST</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/sahilramon2306/blogverse-by-sahil/tree/master" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-type="react">
+              <div class="project-top">
+                <span class="project-index">05</span>
+                <span class="project-type">React productivity app</span>
+              </div>
+              <h3>Todolistify</h3>
+              <p>
+                A responsive React application demonstrating hooks, component structure, practical
+                state management, and polished task interactions.
+              </p>
+              <ul class="tag-list">
+                <li>React</li>
+                <li>Hooks</li>
+                <li>CSS</li>
+                <li>State</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/sahilramon2306/todolistify" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-type="react">
+              <div class="project-top">
+                <span class="project-index">06</span>
+                <span class="project-type">Weather API app</span>
+              </div>
+              <h3>Climatrack</h3>
+              <p>
+                A responsive React weather application with real-time public API integration,
+                structured components, and practical data rendering.
+              </p>
+              <ul class="tag-list">
+                <li>React</li>
+                <li>Public API</li>
+                <li>Responsive</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/sahilramon2306/climatrack" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Technical Stack</p>
+              <h2>Built for support, scale, and clean delivery.</h2>
+            </div>
+            <p>
+              The stack spans enterprise Java, modern JavaScript, relational and document
+              databases, API contracts, troubleshooting tools, and source control.
+            </p>
+          </div>
+
+          <div class="skills-layout reveal">
+            <div class="skill-feature">
+              <h3>Practical full-stack range.</h3>
+              <p>
+                Comfortable moving from database query analysis to REST API debugging, backend
+                implementation, responsive UI work, deployment validation, and bug verification.
+              </p>
+              <div class="section-actions">
+                <a class="btn" href="https://sahilramon2306.github.io/sahil-portfolio/" target="_blank" rel="noreferrer">Current Portfolio</a>
+                <a class="btn" href="https://drive.google.com/file/d/1y11RGkmwxlgW4j0YAYq5TE1GcuuC2_GD/view?usp=sharing" target="_blank" rel="noreferrer">Certificate</a>
+              </div>
+            </div>
+
+            <div class="skill-cloud">
+              <div class="skill-columns">
+                <div class="skill-group">
+                  <h3>Languages</h3>
+                  <ul>
+                    <li>Java</li>
+                    <li>JavaScript</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>SQL</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <h3>Frameworks</h3>
+                  <ul>
+                    <li>Spring Boot</li>
+                    <li>Spring MVC</li>
+                    <li>Spring Data JPA</li>
+                    <li>React.js</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <h3>Databases</h3>
+                  <ul>
+                    <li>MongoDB</li>
+                    <li>MySQL</li>
+                    <li>MS SQL Server</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <h3>Tools</h3>
+                  <ul>
+                    <li>Postman</li>
+                    <li>Git</li>
+                    <li>SVN</li>
+                    <li>Tomcat</li>
+                    <li>VS Code</li>
+                    <li>Eclipse</li>
+                    <li>GitHub</li>
+                    <li>Windows</li>
+                    <li>XML</li>
+                    <li>JSON</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-kicker">Education and Certification</p>
+              <h2>Foundation plus hands-on training.</h2>
+            </div>
+            <p>
+              Engineering education reinforced by full-stack training across Java, Spring Boot,
+              SQL, JavaScript, and web application development.
+            </p>
+          </div>
+
+          <div class="education-grid">
+            <article class="education-card reveal">
+              <span>Aug 2018 - June 2022</span>
+              <h3>Bachelor of Technology</h3>
+              <p>
+                Cooch Behar Government Engineering College, West Bengal. Graduated with CGPA 8.15.
+              </p>
+            </article>
+            <article class="education-card reveal">
+              <span>Feb 2024</span>
+              <h3>Full Stack Web Development Certification</h3>
+              <p>
+                QSpiders and JSpiders, Kolkata. Hands-on training in HTML, CSS, JavaScript, SQL,
+                Java, and Spring Boot.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="contact-wrap">
+            <div class="reveal">
+              <p class="section-kicker">Contact</p>
+              <h2>Need a dependable full-stack engineer?</h2>
+              <p>
+                Send a role, project brief, support challenge, or collaboration note. Sahil is
+                available for software engineering opportunities and full-stack work.
+              </p>
+              <div class="contact-actions">
+                <a class="btn primary" href="mailto:sahilreza0000@gmail.com">Email Sahil</a>
+                <a class="btn" href="tel:+917076036126">Call</a>
+              </div>
+            </div>
+
+            <div class="contact-panel reveal" aria-label="Contact links">
+              <button type="button" id="copyEmail">
+                <span>sahilreza0000@gmail.com</span>
+                <span id="copyStatus">Copy</span>
+              </button>
+              <a href="tel:+917076036126">
+                <span>+91 70760 36126</span>
+                <span>Call</span>
+              </a>
+              <a href="https://www.linkedin.com/in/sahil-reza-8b097a1ba/" target="_blank" rel="noreferrer">
+                <span>LinkedIn</span>
+                <span>Open</span>
+              </a>
+              <a href="https://github.com/sahilramon2306" target="_blank" rel="noreferrer">
+                <span>GitHub</span>
+                <span>Open</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <span>Built for Sahil Reza.</span>
+          <span>Java - Spring Boot - MERN - REST APIs - SQL</span>
+        </footer>
+      </section>
+    </main>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sahil Reza",
+        "jobTitle": "Technical Support Engineer",
+        "email": "mailto:sahilreza0000@gmail.com",
+        "telephone": "+917076036126",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kolkata",
+          "addressRegion": "West Bengal",
+          "addressCountry": "IN"
+        },
+        "url": "https://sahilramon2306.github.io/sahil-portfolio/",
+        "sameAs": [
+          "https://github.com/sahilramon2306",
+          "https://www.linkedin.com/in/sahil-reza-8b097a1ba/"
+        ],
+        "knowsAbout": [
+          "Java",
+          "Spring Boot",
+          "REST APIs",
+          "SQL",
+          "React",
+          "Node.js",
+          "Express.js",
+          "MongoDB"
+        ]
+      }
+    </script>
+
+    <script>
+      const root = document.documentElement;
+      const body = document.body;
+      const progressBar = document.querySelector("#progressBar");
+      const themeToggle = document.querySelector("#themeToggle");
+      const menuToggle = document.querySelector("#menuToggle");
+      const navLinks = document.querySelector("#navLinks");
+      const sectionLinks = [...document.querySelectorAll(".nav-links a")];
+      const sections = sectionLinks.map((link) => document.querySelector(link.getAttribute("href")));
+      const filterButtons = [...document.querySelectorAll(".filter-btn")];
+      const projectCards = [...document.querySelectorAll(".project-card")];
+      const projectSearch = document.querySelector("#projectSearch");
+      const projectCount = document.querySelector("#projectCount");
+      const copyEmail = document.querySelector("#copyEmail");
+      const copyStatus = document.querySelector("#copyStatus");
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      let activeProjectFilter = "all";
+
+      const savedTheme = localStorage.getItem("sahil-portfolio-theme");
+      const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+      function applyTheme(theme, persist = false) {
+        root.dataset.theme = theme;
+        themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+        themeMeta.setAttribute("content", theme === "dark" ? "#10130f" : "#0c7a63");
+
+        if (persist) {
+          localStorage.setItem("sahil-portfolio-theme", theme);
+        }
+      }
+
+      applyTheme(savedTheme || preferredTheme);
+
+      function updateProgress() {
+        const scrollMax = document.documentElement.scrollHeight - window.innerHeight;
+        const percent = scrollMax > 0 ? (window.scrollY / scrollMax) * 100 : 0;
+        progressBar.style.width = `${percent}%`;
+      }
+
+      function updateActiveLink() {
+        const offset = window.innerHeight * 0.32;
+        let activeId = "top";
+
+        sections.forEach((section) => {
+          if (section && section.getBoundingClientRect().top <= offset) {
+            activeId = section.id;
+          }
+        });
+
+        sectionLinks.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === `#${activeId}`);
+        });
+      }
+
+      function closeMenu() {
+        body.classList.remove("nav-open");
+        menuToggle.setAttribute("aria-label", "Open menu");
+      }
+
+      function updateProjectVisibility() {
+        const query = projectSearch.value.trim().toLowerCase();
+        let visible = 0;
+
+        projectCards.forEach((card) => {
+          const matchesFilter = activeProjectFilter === "all" || card.dataset.type === activeProjectFilter;
+          const matchesSearch = !query || card.textContent.toLowerCase().includes(query);
+          const matches = matchesFilter && matchesSearch;
+
+          card.hidden = !matches;
+          if (matches) visible += 1;
+        });
+
+        projectCount.textContent = `Showing ${visible} of ${projectCards.length} selected projects`;
+      }
+
+      themeToggle.addEventListener("click", () => {
+        const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(nextTheme, true);
+      });
+
+      menuToggle.addEventListener("click", () => {
+        body.classList.toggle("nav-open");
+        menuToggle.setAttribute("aria-label", body.classList.contains("nav-open") ? "Close menu" : "Open menu");
+      });
+
+      navLinks.addEventListener("click", (event) => {
+        if (event.target.closest("a")) closeMenu();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMenu();
+      });
+
+      window.addEventListener("scroll", () => {
+        updateProgress();
+        updateActiveLink();
+      }, { passive: true });
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          activeProjectFilter = button.dataset.filter;
+
+          filterButtons.forEach((item) => item.classList.toggle("active", item === button));
+          updateProjectVisibility();
+        });
+      });
+
+      projectSearch.addEventListener("input", updateProjectVisibility);
+
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(item));
+      } else {
+        document.querySelectorAll(".reveal").forEach((item) => item.classList.add("visible"));
+      }
+
+      copyEmail.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("sahilreza0000@gmail.com");
+          copyStatus.textContent = "Copied";
+          setTimeout(() => {
+            copyStatus.textContent = "Copy";
+          }, 1400);
+        } catch {
+          window.location.href = "mailto:sahilreza0000@gmail.com";
+        }
+      });
+
+      updateProgress();
+      updateActiveLink();
+      updateProjectVisibility();
+    </script>
+  </body>
+</html>
